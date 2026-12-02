@@ -31,7 +31,7 @@ const SYNC_STALE_MS = [
   63 * 60 * 1000, // stale after 63 minutes fo hourly sync
   25 * 60 * 60 * 1000, // stale after 25 hours for daily sync
   8 * 24 * 60 * 60 * 1000, // stale after 8 days for weekly sync
-  29 * 24 * 60 * 60 * 1000 // stale after 29 days for monthly syncs (every 28 days)
+  32 * 24 * 60 * 60 * 1000 // stale after 32 days for monthly syncs
 ];
 
 function syncStatus(lastSyncedAt, syncInterval, clockOffsetMs = 0) {
